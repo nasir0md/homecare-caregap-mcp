@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv
+.DS_Store
+# Uncomment next line if you choose not to commit the generated DuckDB file
+# data/homecare.duckdb
